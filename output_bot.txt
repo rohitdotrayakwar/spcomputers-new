@@ -1,0 +1,17 @@
+
+> sp-computers@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.15
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 5.9s (1380 modules)
+ GET / 200 in 7134ms
+ ✓ Compiled in 1191ms (686 modules)
+ GET / 200 in 388ms
+ ✓ Compiled in 1535ms (1380 modules)
+ GET / 200 in 247ms

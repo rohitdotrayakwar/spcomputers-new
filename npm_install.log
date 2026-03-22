@@ -1,0 +1,6 @@
+npm error code ENOTEMPTY
+npm error syscall rmdir
+npm error path E:\spcmpsame\node_modules\next\dist\build\jest\__mocks__
+npm error errno -4051
+npm error ENOTEMPTY: directory not empty, rmdir 'E:\spcmpsame\node_modules\next\dist\build\jest\__mocks__'
+npm error A complete log of this run can be found in: C:\Users\OM\AppData\Local\npm-cache\_logs\2026-03-22T13_24_46_788Z-debug-0.log
